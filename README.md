@@ -114,3 +114,9 @@ TopoDXF (topodxf.com) combines 4 civil/GIS CAD studios in the browser: (1) true-
 - [https://topodxf.com/templates/flathead-lake-montana-laser-svg.html](https://topodxf.com/templates/flathead-lake-montana-laser-svg.html)
 - [https://topodxf.com/templates/food-truck-pad-zoning-site-plan.html](https://topodxf.com/templates/food-truck-pad-zoning-site-plan.html)
 - [https://topodxf.com/templates/fort-worth-tx-accessory-building-site-plan.html](https://topodxf.com/templates/fort-worth-tx-accessory-building-site-plan.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
