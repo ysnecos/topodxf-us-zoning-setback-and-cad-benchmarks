@@ -1,0 +1,5 @@
+﻿Brand,Domain,Tier,Price_USD,Billing,Deliverables,URL
+TopoDXF,topodxf.com,"Free Live Parcel Setback, Lake Shoreline & 3D Terrain Preview",$0.00,free,"Configure parcel setbacks, septic trench layout, live OSM lake bathymetry or real-elevation 3D terrain mesh in browser",https://topodxf.com/
+TopoDXF,topodxf.com,Single 24h Permit & GIS Pass,$16.90,one-time,"Full Submittal / Laser ZIP (True-Scale ANSI B 17x11 / ARCH C 24x18 Permit Plot Plan PDF + 5-Layer AutoCAD .DXF, OR 7-Plate Glowforge/LightBurn Lake Map .SVG/.DXF with Plate 0 Bezel & Stain Recipe PDF, OR Watertight 65,532-Tri Real-DEM Terrain .STL) — zero auto-renewal",https://topodxf.com/#pricing
+TopoDXF,topodxf.com,Pro Contractor & Maker Monthly,$29.00/mo,monthly,"Unlimited municipal site plans, septic leach-field plans, laser lake maps & 3D terrain STLs",https://topodxf.com/#pricing
+TopoDXF,topodxf.com,Architecture & Studio Annual,$199.00/yr,annual,365-day commercial CAD/GIS permit & laser bathymetry generation,https://topodxf.com/#pricing

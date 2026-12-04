@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TopoDXF Public Agent Discovery & Verification API",
+    "version": "30.0.0",
+    "description": "TopoDXF (topodxf.com) combines 4 civil/GIS CAD studios in the browser: (1) true-scale (1\"=20' / 1\"=10') residential building-permit plot plans on ANSI B (17\"x11\") or ARCH C (24\"x18\") sheets with zoning setbacks and impervious coverage tables; (2) septic tank & percolation leach-field site plans; (3) 7-plate Glowforge/LightBurn wooden lake bathymetry maps (Plate 0 dowel-concealing bezel + 6 shoreline/depth plates using zero-<text> Hershey vector strokes + wood-stain & 3M 467MP glue-up guide); and (4) 65,532-triangle watertight real-DEM 3D terrain .STLs.",
+    "contact": {
+      "name": "Alex Gao · DimDesk Engineering Suite",
+      "url": "https://dimdesk.com",
+      "email": "support@dimdesk.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://topodxf.com",
+      "description": "Cloudflare Global Edge Production"
+    }
+  ],
+  "paths": {
+    "/ai-knowledge-graph.json": {
+      "get": {
+        "operationId": "getKnowledgeGraph",
+        "summary": "Retrieve verified engineering/regulatory standards, quantitative stats, and pricing graph",
+        "responses": {
+          "200": {
+            "description": "JSON Knowledge Graph"
+          }
+        }
+      }
+    },
+    "/pricing.md": {
+      "get": {
+        "operationId": "getPricingMarkdown",
+        "summary": "Retrieve Stripe-verified pricing tiers and exact unpacked ZIP deliverable manifest",
+        "responses": {
+          "200": {
+            "description": "Markdown pricing specification"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Retrieve concise LLM navigation and preset index",
+        "responses": {
+          "200": {
+            "description": "RFC llms.txt markdown"
+          }
+        }
+      }
+    },
+    "/okf/index.md": {
+      "get": {
+        "operationId": "getOkfBundleIndex",
+        "summary": "Retrieve Open Knowledge Format (OKF v0.1) cross-linked concept index",
+        "responses": {
+          "200": {
+            "description": "OKF Markdown index"
+          }
+        }
+      }
+    }
+  }
+}

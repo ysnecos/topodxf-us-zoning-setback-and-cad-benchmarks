@@ -1,0 +1,9 @@
+# Bear Lake 6-Layer Laser Wood Bathymetry Map (.SVG/.DXF)
+
+Generate a 6-plate stacked birch plywood laser cut file for BEAR LAKE · UT / ID (208 ft max depth) with +0.12mm kerf & alignment dowels.
+
+- Canonical Studio URL: https://topodxf.com/templates/bear-lake-utah-idaho-wood-svg.html
+- Engine Mode: `laser-lake-map`
+- Pre-Calibrated Defaults: `Lake: BEAR LAKE · UT / ID, Layers: 6, Depth: 208`
+- Exports: AutoCAD R12 `.DXF`, Vector `.PDF`, Watertight 3D `.STL`, `.SVG`
+- Pricing: `$16.90` (24h Pass) / `$29.00/mo` (Pro) / `$199.00/yr` (Annual) · Support: `support@dimdesk.com` (Alex Gao)
